@@ -4,6 +4,7 @@ At this point in the project's history, the wiki is simply a grab bag of brain d
 
 For the convenience of all participants, please try to ensure that all pages you create in the wiki link directly or indirectly to this page.
 
+* [[Purpose]]
 * [[Use Cases]]
 * [[Ontology]]
 * [[Technology]]
