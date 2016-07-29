@@ -32,6 +32,9 @@ Put an architectural description and/or diagram here...
       * MySQL / MariaDB
     * NoSQL
       * MongoDB
+    * ORM's - Object Relational Mapper
+      * SQL Alchemy
+        [[SQL Alchemy Evaluation]]
 
   * Deployment / Hosting
     * Container
