@@ -1,10 +1,23 @@
 ## JSON Interface analysis
 An analysis of the TMDB JSON Interface and how it may apply to the VideoBrainz schema.
 
-### CONFIGURATION
+### Configuration
 See [TMDB API Doc: Configuration](http://docs.themoviedb.apiary.io/#reference/configuration/configuration/get)
 
 This command retrieves a collection of global variables that applications need to know in order to work with other parts of the API.  The configuration is currently comprised of two parts: image interface constraints, and the set of tags available.
+
+Images are obtained using a URL constructed so:
+
+`{base_url}{size}{image_path}`
+
+The `base_url` is provided in the various image categories in the configuration output.  The `size` options are also provided there.  `image_path` is provided in tables related to other entities.  So a Movie will have a backdrop_image `image_path`; as well as a poster `image_path`.
+
+There appears to be 5 kinds of images: backgrounds, logos, posters, profiles, and stills.  The sizes are all of the form `{dimension}{pixels}`; where `dimension` is `w' or `h` representing width and height respectively.  The special size `original` is supported by all image types and represents the original image uploaded.
+
+`background` and `poster` seem to be associated with Lists, Collections, Movies, and TV Shows.
+`logo` seems to be associated with company
+`profile` seems to be associated with person
+`still` seems to be associated with TV episodes
 
 ### Account
 See [TMDB API Doc: Account](http://docs.themoviedb.apiary.io/#reference/account/post)
