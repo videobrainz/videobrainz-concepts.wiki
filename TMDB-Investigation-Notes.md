@@ -1,3 +1,27 @@
+## JSON Interface analysis
+An analysis of the TMDB JSON Interface and how it may apply to the VideoBrainz schema.
+
+### CONFIGURATION
+See [TMDB API Doc: Configuration](http://docs.themoviedb.apiary.io/#reference/configuration/configuration/get)
+
+This command retrieves a collection of global variables that applications need to know in order to work with other parts of the API.  The configuration is currently comprised of two parts: image interface constraints, and the set of tags available.
+
+### Account
+See [TMDB API Doc: Account](http://docs.themoviedb.apiary.io/#reference/account/post)
+
+Not much to note here.  VideoBrainz will follow and leverage the Account approach used on other MetaBrainz projects.  However, in the context of VideoBrainz it's useful to note the following from the json response: `"include_adult": false,`.  This indicates, of course, that being able to tag and filter out data about "Adult" content is an important feature for their community.  Something VideoBrainz should definitely consider supporting.
+
+### Authentication
+See [TMDB API Doc: Authentication](http://docs.themoviedb.apiary.io/#reference/authentication/get)
+
+One thing to note about this interface is explicit support for guest sessions.  Other than that this isn't something we really need to concern ourselves with.  VideoBrainz will be following an authentication strategy in line with other MetaBrainz projects.
+
+### Certifications
+See [TMDB API Doc: Certifications](http://docs.themoviedb.apiary.io/#reference/certifications/certificationmovielist/get)
+
+This one is a concept we'll want to support.  I'm most familiar with these as "Ratings".  The JSON response provides a listing, by country, of the certifications (ratings) assignable to a movie.  The interface also supports certifications for TV shows.  For each certification set for a country, the various rankings are ordered.  This helps support being able to search for Movies (or TV shows) based upon criteria such as "is rated PG"; or "is rated <= PG".  Also, a detailed description of the meaning of the rating is provided.
+
+## Notes
 Random notes made during my investigation of the TMDB schema:
 * The schema is not directly documented; but the API is.  From that a pretty good approximation of the schema can be constructed.  TMDB uses a JSON API that is [documented here](http://docs.themoviedb.apiary.io/#).
 * The API now supports TV shows:
