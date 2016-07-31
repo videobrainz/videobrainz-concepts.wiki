@@ -1,6 +1,6 @@
 ## Collection Management
 
-Collection Management is simply that; the task of maintaining some kind of collection.  Typically its in regards to a persons personal library of videos.
+Collection Management is simply that; the task of maintaining some kind of collection.  Typically its in regards to a person's personal library of videos.
 
 ### Typical Tasks for Collection Management
 1. Add to my collection.  [[Add To Collection]]
@@ -9,12 +9,22 @@ Collection Management is simply that; the task of maintaining some kind of colle
 4. Organize Storage of Collection.
 
 ### VideoBrainz capabilities/attributes/entities supporting Collection Management
-1. Physical Media - collection management needs to deal with the form the media comes in.
-   * UPC Codes
-   * Disc identifiers
-   * Cover Art
-   * Packaging information
-2. Digital Media
+1. Collections: public and private.
+2. API for adding entities to appropriate collections.
+3. Distinguishing between formats:
+   1. Physical Media.
+      * UPC Codes
+      * Disc Identifiers
+      * Cover Art
+      * Packaging Information
+      * Date/Country of Release
+      * Languages (audio, subtitle)
+      * Can contain multiple items (2 films on one disc, box sets, ...)
+   2. Digital Media
+      * Cover Art
+      * File/Stream Fingerprint
+      * Date/Country of Release
+      * Languages (audio, subtitle)
 
 ## Play Media.
 The Play Media use case is closely tied with Collection Management.  Play Media implies that you have access to some kind of library.  With the concept of YouTube videos and other online accessible content, things get more interesting.
@@ -30,6 +40,8 @@ The Play Media use case is closely tied with Collection Management.  Play Media 
 7. Resume (possibly MUCH later)
 
 ### VideoBrainz capabilities/entities/attributes Supporting Play Media
+1. File/Stream/Medium fingerprint
+2. Collections (player can treat them as playlists)
 
 ## Fan Support
 
