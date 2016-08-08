@@ -1,21 +1,17 @@
-This are my initial thoughts of what VB entities could be.
-For now, I'm using entity names based on BookBrainz and/or MusicBrainz; whether or not they need video-ification remains to be seen.
+Converting this from the singular opinion of one person to the working copy of the ontology.
 
-# Work
+# Recording (was Work)
 
-This would be the basic entity for a video.
-It represents the video in general, but not any specific edition (e.g. "director's cut"), or publication (e.g. "Spanish DVD Release").
-For TV series, there should probably be a separate work per episode.
-
-* dukeja: The notion of work here I think is very different than the idea of work in MusicBrainz, for example.  I think Work in the video context is closer to the notion of Recording in MusicBrainz.  It's a production.  But what I think you're talking about is what a studio films.  After filming they then go through various editing and release processes that can be modeled separately.  I tend to prefer the name "Production" for this reason.  A production implies that there are things "in the can"; that can be subsequently mixed, cut, and processed into various forms and released in various forms.  The the thing common to all of that is a single production.
+This would be the basic entity for a video.  It represents the collection of recordings prior to the editing process.  A whole host of people go into the production of this work.  It represents the video in general, but not any specific edition (e.g. "director's cut"), or publication (e.g. "Spanish DVD Release").
 
 ## Entity Links
-* Work
-  * Based On/Remake Of/...
-* Collection
-  * Included In
-* Series
-  * Part Of
+* Recording
+  * Based On/Remake Of/Use Of...
+* Edition
+  * A specific video that is the result of an editing process applied to a Recording.
+* Person
+  * Cast relationships: <<u>Person</u>(Actor), <u>Person</u>(Role), <u>Recording</u>>
+  * Crew relationships: <<u>Person</u>(Crew), <u>Job</u>(Crew Position), <u>Recording</u>>
 
 ## Cross-Brainz Links
 * BookBrainz
@@ -25,24 +21,19 @@ For TV series, there should probably be a separate work per episode.
 * MusicBrainz
   * Release Group
     * Has Soundtrack
-  * Recording?? (dukeja).  For example, Stanley Kubrik's use of various recordings in the soundtracks of his movies.  Or if a certain song is played in a movie.  Those songs are usually credited.  Sometimes those songs are re-recorded for the movie, sometimes they're not.
+  * Recording
 
 # Edition
 
-This would be a specific edition of a work
-
-For the purpose of playback tracking etc, this would probably be the appropriate entity.
+This would be a specific edition of a work.  It represents the result of an editing process on the raw artifacts produced for a <u>Recording</u>.  For the purpose of playback tracking etc, this would probably be the appropriate entity.
 
 # Publication
 
-This would be a specific release of one or more Editions.
-DVD, Blu-Ray, and digital would have separate publication entries (and would each have multiple entries for each different release package).
+This would be a group of <u>Edition</u>'s that have been bundled together and released as a single package.  The theatrical release, broadcast, DVD, Blu-Ray, and digital releases would all have separate publication entries.
 
-* (dukeja): The possible inclusion of multiple Editions is not to imply that they are from the same underlying Work.  They may be derived works "The Making of...."; or complementary (News reels at the time the movie was originally released).  They may also include other items that aren't videos: music, still images, documents.
+# Person
 
-# Artist
-
-* (dukeja) I'm leaning in favor of "Person" as BookBrainz has done.
+This would be a person, real or fictitious.  <u>Recording</u>'s reference <u>Person</u>'s for the cast and crew as well as the roles the cast plays.  Roles might reference real or fictitious people.  Cast and Crew always represent real people.
 
 # Group
 
