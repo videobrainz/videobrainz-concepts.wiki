@@ -52,6 +52,10 @@ A collection is tied to a specific VB user/editor. It can be public or private, 
 
 * (dukeja): does it necessarily have to be tied to a specific VB user/editor?  I certain can see this as a use case.  But what about official collections - or perhaps Sets? - like the 2015 Academy Award Winners.  Other sites support this kind of concept and I think it would be good to support it as well.  Perhaps this is separate from "Collection".
 
+# Job
+
+A job is a position a crew member supports in the creation of a video.  Examples include "Director", "Editor", "Cameraman", etc.
+
 # Open Questions
 1. TV: Should a TV show and/or season be separate entities? Or would they simple be Series?
    * dukeja: There certainly is a separate notion of show and season; and I think that show would have attributes separate from season.  In general I advocate separate entities.  They have different attributes and relationships.  They do share some things in common with the more general idea of Series; but many of their attributes are unique to them.
