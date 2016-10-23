@@ -1,5 +1,7 @@
 Converting this from the singular opinion of one person to the working copy of the ontology.
 
+(zastai): Currently seems very film-focused; a TV show doesn't really fit in very nicely. There would probably need to be an entity that could capture a TV show format (e.g. The Voice, Big Brother) which would then link to all various different TV shows based on that format (and show > season > episode). I suppose "Format" could also cover cases where TV shows are "remade", like The Prisoner and V.
+
 # Recording (was Work)
 
 This would be the basic entity for a video.  It represents the collection of recordings prior to the editing process.  A whole host of people go into the production of this work.  It represents the video in general, but not any specific edition (e.g. "director's cut"), or publication (e.g. "Spanish DVD Release").
@@ -45,6 +47,7 @@ A series (ordered or unordered) of other entities (probably homogenous).
 Would apply to all sorts of groupings.
 
 * (dukeja): What do you mean by homogenous?
+  * (zastai): That you could have a Series of Editions, a Series of Jobs, ... but not a Series that contained Groups, Publications and Recordings.
 
 # Collection
 
